@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Screen Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="panel">
+      <h2>User A</h2>
+      <div class="log" id="logA"></div>
+      <div class="row">
+        <input id="inputA" placeholder="Type message from A">
+        <button id="sendA">Send</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>User B</h2>
+      <div class="log" id="logB"></div>
+      <div class="row">
+        <input id="inputB" placeholder="Type message from B">
+        <button id="sendB">Send</button>
+      </div>
+    </div>
+  </div>
+  <div class="status" id="status">Connecting...</div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
